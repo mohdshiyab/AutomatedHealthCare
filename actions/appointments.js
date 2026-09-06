@@ -9,9 +9,13 @@ import { addDays, addMinutes, format, isBefore, endOfDay } from "date-fns";
 import { Auth } from "@vonage/auth";
 
 // Initialize Vonage Video API client
+const vonagePrivateKey = process.env.VONAGE_PRIVATE_KEY
+  ? process.env.VONAGE_PRIVATE_KEY.replace(/\\n/g, "\n")
+  : undefined;
+
 const credentials = new Auth({
   applicationId: process.env.NEXT_PUBLIC_VONAGE_APPLICATION_ID,
-  privateKey: process.env.VONAGE_PRIVATE_KEY,
+  privateKey: vonagePrivateKey,
 });
 const options = {};
 const vonage = new Vonage(credentials, options);
