@@ -226,7 +226,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to view the 
 
 **Shiyab**
 - GitHub: [@mohdshiyab](https://github.com/mohdshiyab)
-- Email: [shihabputtur3@gmail.com](mailto:shihabputtur3@gmail.com)
+- Email: [shihabputtur2@gmail.com](mailto:shihabputtur2@gmail.com)
 
 ---
 
